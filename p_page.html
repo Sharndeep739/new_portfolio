@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>project</title>
+    <style>
+        *{
+            margin: 0px;
+            padding: 0px;
+        }
+        body{
+            height: 1500px;
+            width: 100vw;
+            /* border: 3px solid black; */
+            background-color: rgb(41, 41, 41);
+        }
+        .row1{
+            width: 100%;
+            height: 25%;
+            /* border: 2px solid red; */
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+        }
+        .row2{
+            width: 100%;
+            height: 25%;
+            /* border: 2px solid red; */
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+        }
+        .row3{
+            width: 100%;
+            height: 25%;
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+        }
+        .row4{
+            width: 100%;
+            height: 25%;
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+        }
+        .row1 #box1{
+            height: 80%;
+            width: 30%;
+            background-image: url("bick.jpg");
+            background-position-x: -50px;
+            background-size: cover;
+            border-radius: 20px;
+            box-shadow: 0px 0px 15px rgb(0, 0, 0);
+        }
+        .row1 #box1:hover{
+            box-shadow: 0px 0px 15px rgb(75, 189, 255);
+        }
+        .row1 #box2{
+            height: 80%;
+            width: 30%;
+            background-image: url("button.jpg");
+            background-position-x: -50px;
+            background-size: cover;
+            border-radius: 20px;
+            box-shadow: 0px 0px 15px rgb(0, 0, 0);
+        }
+        .row1 #box2:hover{
+            box-shadow: 0px 0px 15px rgb(75, 189, 255);
+        }
+        .row2 #box1{
+            height: 80%;
+            width: 30%;
+            background-image: url("home.jpg");
+            background-position-x: -50px;
+            background-size: cover;
+            border-radius: 20px;
+            box-shadow: 0px 0px 15px rgb(0, 0, 0);
+        }
+        .row2 #box1:hover{
+            box-shadow: 0px 0px 15px rgb(75, 189, 255);
+        }
+        .row2 #box2{
+            height: 80%;
+            width: 30%;
+            background-image: url("html_css.jpg");
+            background-position-x: -50px;
+            background-size: cover;
+            border-radius: 20px;
+            box-shadow: 0px 0px 15px rgb(0, 0, 0);
+        }
+        .row2 #box2:hover{
+            box-shadow: 0px 0px 15px rgb(75, 189, 255);
+        }
+        .row3 #box1{
+            height: 80%;
+            width: 30%;
+            background-image: url("bithday.jpg");
+            background-position-x: -50px;
+            background-size: cover;
+            border-radius: 20px;
+            box-shadow: 0px 0px 15px rgb(0, 0, 0);
+        }
+        .row3 #box1:hover{
+            box-shadow: 0px 0px 15px rgb(75, 189, 255);
+        }
+        .row3 #box2{
+            height: 80%;
+            width: 30%;
+            background-image: url("keypad.jpg");
+            background-position-x: -80px;
+            background-size: cover;
+            border-radius: 20px;
+            box-shadow: 0px 0px 15px rgb(0, 0, 0);
+        }
+        .row3 #box2:hover{
+            box-shadow: 0px 0px 15px rgb(75, 189, 255);
+        }
+        .row4 #box1{
+            height: 80%;
+            width: 30%;
+            background-image: url("login.jpg");
+            background-position-x: -50px;
+            background-size: cover;
+            border-radius: 20px;
+            box-shadow: 0px 0px 15px rgb(0, 0, 0);
+        }
+        .row4 #box1:hover{
+            box-shadow: 0px 0px 15px rgb(75, 189, 255);
+        }
+        .row4 #box2{
+            height: 80%;
+            width: 30%;
+            background-image: url("p_button.jpg");
+            background-position-x: -70px;
+            background-size: cover;
+            border-radius: 20px;
+            box-shadow: 0px 0px 15px rgb(0, 0, 0);
+        }
+        .row4 #box2:hover{
+            box-shadow: 0px 0px 15px rgb(75, 189, 255);
+        }
+        .button{
+            height: 60px;
+            width: 100%;
+            /* border: 2px solid white; */
+            position: absolute;
+            top: 344px;
+            left: 0px;
+            display: flex;
+            flex-direction: row;
+            justify-content: space-around;
+            align-items: center;
+        }
+        .button button{
+            width: 80px;
+            padding: 8px 0;
+            border-radius: 15px;
+            border: none;
+            cursor: pointer;
+            color: white;
+            background: transparent;
+            box-shadow: 0px 0px 8px rgb(0, 255, 242);
+        }
+        .button2{
+            height: 60px;
+            width: 100%;
+            /* border: 2px solid white; */
+            position: absolute;
+            top: 344px;
+            left: 0px;
+            margin-top: 376px;
+            display: flex;
+            flex-direction: row;
+            justify-content: space-around;
+            align-items: center;
+        }
+        .button2 button{
+            width: 80px;
+            padding: 8px 0;
+            border-radius: 15px;
+            border: none;
+            cursor: pointer;
+            color: white;
+            background: transparent;
+            box-shadow: 0px 0px 8px rgb(0, 255, 242);
+        }
+        .button3{
+            height: 60px;
+            width: 100%;
+            /* border: 2px solid white; */
+            position: absolute;
+            top: 344px;
+            left: 0px;
+            margin-top: 749px;
+            display: flex;
+            flex-direction: row;
+            justify-content: space-around;
+            align-items: center;
+        }
+        .button3 button{
+            width: 80px;
+            padding: 8px 0;
+            border-radius: 15px;
+            border: none;
+            cursor: pointer;
+            color: white;
+            background: transparent;
+            box-shadow: 0px 0px 8px rgb(0, 255, 242);
+        }
+        .button4{
+            height: 60px;
+            width: 100%;
+            /* border: 2px solid white; */
+            position: absolute;
+            top: 344px;
+            left: 0px;
+            margin-top: 1126px;
+            display: flex;
+            flex-direction: row;
+            justify-content: space-around;
+            align-items: center;
+        }
+        .button4 button{
+            width: 80px;
+            padding: 8px 0;
+            border-radius: 15px;
+            border: none;
+            cursor: pointer;
+            color: white;
+            background: transparent;
+            box-shadow: 0px 0px 8px rgb(0, 255, 242);
+        }
+    </style>
+</head>
+<body>
+    <div class="row1">
+        <div id="box1"></div>
+        <div id="box2"></div>
+    </div>
+    <div class="row2">
+        <div id="box1"></div>
+        <div id="box2"></div>
+    </div>
+    <div class="row3">
+        <div id="box1"></div>
+        <div id="box2"></div>
+    </div>
+    <div class="row4">
+        <div id="box1"></div>
+        <div id="box2"></div>
+    </div>
+    <div class="button">
+       <a href="project1.html"><button class="btn1">Visit</button></a> 
+       <a href="project2.html"><button class="btn2">Visit</button></a> 
+    </div>
+    <div class="button2">
+       <a href="project3.html"><button class="btn1">Visit</button></a> 
+       <a href="project4.html"><button class="btn2">Visit</button></a> 
+    </div>
+    <div class="button3">
+       <a href="project5.html"><button class="btn1">Visit</button></a> 
+       <a href="project6.html"><button class="btn2">Visit</button></a> 
+    </div>
+    <div class="button4">
+        <a href="project7.html"><button class="btn1">Visit</button></a> 
+        <a href="project8.html"><button class="btn2">Visit</button></a> 
+    </div>
+</body>
+</html>

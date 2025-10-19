@@ -1,0 +1,261 @@
+*{
+    margin: 0;
+    padding: 0;
+    border: berder-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+body{
+    background-color: rgb(41, 41, 41);
+}
+header{
+    height: 80px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.iner{
+    height: 100%;
+    width: 500px;
+    display: flex;
+
+}
+.iner div{
+    text-transform: uppercase;
+    font-size: 15px;
+    font-weight: 700;
+    color: white;
+    height: 100%;
+    width: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    filter: drop-shadow(0px 0px 6px black);
+}
+.right-box{
+    height: 660px;
+    width: 450px;
+    position: absolute;
+    right: 0px;
+    top: 0px;
+     box-shadow:  inset -7px -7px 15px  rgb(2,176,226);
+}
+.img{
+    height: 430px;
+    width: 430px;
+    background-color: rgb(41, 41, 41);
+    border-radius: 50%;
+    position: absolute;
+    right: 220px;
+    top: 100px;
+    box-shadow: 7px 7px 7px 6px rgba(0, 0, 0, 0.4);
+    box-shadow: -7px -7px -7px 5px rgba(0, 0, 0, 0.4);
+
+}
+.img .curcul{
+    height: 77%;
+    width: 77%;
+    border-radius: 50%;
+    border: 12px solid white;
+    box-shadow: 0px 0px 40px  rgb(2,176,226);
+    /* box-shadow: inset 0px 0px 30px #2929ff; */
+    align-content: center;
+    position: absolute;
+    top: 39px;
+    left: 40px;
+    background-image: url("DSC_2245.JPG");
+    background-size: cover;
+    background-position-y:-170px;
+
+}
+.img .curcul1{
+    height: 77%;
+    width: 77%;
+    border-radius: 50%;
+    border: 12px solid white;
+    /* box-shadow: 0px 0px 30px #2929ff; */
+    box-shadow: inset 0px 0px 30px  rgb(2,176,226);;
+    position: absolute;
+    top: 40px;
+    left: 40px;
+}
+.right-text{
+    height: 300px;
+    width: 550px;
+    position: relative;
+    left: 120px;
+    top: 120px;
+    color: white;
+    display: inline-block;
+    text-transform: capitalize;
+    font-weight: 700;
+    
+}
+.right-text p{
+display: inline-block;
+font-size: 17px;
+}
+#name{
+    color:  rgb(2,176,226);
+}
+.p2{
+    margin-top: 17px;
+    font-size: 40px;
+    color:  rgb(2,176,226);
+}
+.p3{
+    margin-top: 22px;
+    font-weight: 200;
+}
+.right-text button{
+    width: 170px;
+    padding: 15px 0;
+    border-radius: 7px;
+    margin-top: 25px;
+    margin-right:20px ;
+    border: 2px solid rgb(2,176,226);
+    background: transparent;
+    color:  rgb(2,176,226);
+    font-weight: 600;
+    font-size: 15px;
+}
+.right-text #btn1{
+    width: 100px;
+    color: rgb(0, 0, 0);
+    background-color: rgb(2,176,226);
+
+}
+.right-text #btn1:hover{
+    box-shadow: 0px 0px 10px rgb(2,176,226);
+    cursor: pointer;
+}
+#btn2{
+    overflow: hidden;
+    position: relative;
+    overflow: hidden;
+
+}
+#btn2 span{
+    height: 100%;
+    width: 0%;
+    background-color: rgba(2,176,226);
+    z-index: -1;
+    border-radius: 5px;
+    position: absolute;
+    left: 0px;
+    top: 0px;
+    transition: all 0.5s ease-in-out;
+}
+#btn2:hover span{
+    width: 100%;
+}
+#btn2:hover{
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+.logo{
+    height: 100vh;
+    width: 90px;
+    position: absolute;
+    top: 0px;
+    left: 0px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.logo div{
+    height: 65px;
+    width: 100%;
+    color: white;
+    font-size: 30px;
+    display: flex;
+    justify-content: center;
+    cursor: pointer;
+    align-items: center;
+}
+.lang-div{
+    height: 700px;
+    width: 99%;
+    position: relative;
+    top: 280px;
+}
+.lang-div #html{
+    height: 400px;
+    width: 350px;
+    display: inline-block;
+    margin: 50px 0px 0px 70px;
+    border-radius: 60px;
+    box-shadow: 0px 0px 15px rgb(0, 0, 0);
+}
+.lang-div #css{
+    height: 400px;
+    width: 350px;
+    display: inline-block;
+    margin: 50px 0px 0px 70px;
+    border-radius: 60px;
+    box-shadow: 0px 0px 15px rgb(0, 0, 0);
+}
+.lang-div #c{
+    height: 400px;
+    width: 350px;
+    display: inline-block;
+    margin: 50px 0px 0px 70px;
+    border-radius: 60px;
+    box-shadow: 0px 0px 15px rgb(0, 0, 0);
+}
+#html #img{
+    height: 40%;
+    width: 40%;
+    margin-left: 96px;
+    margin-top: 1px;
+    background-image: url("html.png");
+    background-size: cover;
+    background-position-y: 0px ;
+    background-position-x: -10px ;
+    transform: scale(0.4);
+}
+#css #img{
+    height: 40%;
+    width: 40%;
+    margin-left: 95px;
+    margin-top: 1px;
+    background-image: url("css.png");
+    background-size: cover;
+    background-position-x: -10px;
+    transform: scale(0.6);
+}
+#c #img{
+    height: 40%;
+    width: 40%;
+    margin-left: 96px;
+    margin-top: 1px;
+    background-image: url("c.png");
+    background-size: cover;
+    transform: scale(0.4);
+}
+.lang-div #text{
+    height: 90%;
+    width: 90%;
+    margin-left: 20px;
+    color: white;
+    font-weight: lighter;
+    line-height: 25px;
+    text-transform: capitalizes;
+    filter: drop-shadow(0px 0px 10px black);
+}
+
+
+
+footer{
+    height: 70px;
+    width: 99.7%;
+    background-color: rgb(17, 17, 17);
+    color: white;
+    font-size: 15px;
+    position: sticky;
+    margin-top: 210px; 
+    box-shadow: 0px 0px 10px white;
+    text-align: center;
+}

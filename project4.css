@@ -1,0 +1,100 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+p{
+    display: inline;
+    color: black;
+}
+body{
+    height: 100vh;
+    width: 100%;
+    background-image: url("bac.jpg");
+    background-size: cover;
+}
+.nave{
+    height: 70px;
+    width: 100%;
+    backdrop-filter: blur(10px);
+    display: flex;
+  
+}
+.nave p{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 25px;
+    font-family: cursive;
+    position: relative;
+    left: 120px;
+}
+.nave-left{
+    height: 100%;
+    width: 500px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: absolute;
+    right: 100px;
+}
+.nave-left div{
+    cursor: pointer;
+}
+.left-con{
+    width: 70px;
+    height: 100vh;
+    background-color: black;
+    position: absolute;
+    top: 0px;
+    color: white;
+    font-size: 40px;
+    text-align: center;
+    text-transform: capitalize;
+}
+.main-cont{
+    height: 150px;
+    width: 500px;
+    color: rgb(255, 153, 0);
+    text-transform: uppercase;
+    position: relative;
+    left: 430px;
+    top: 110px;
+    font-size: 50px;
+    font-weight: 700;
+    font-family: Arial, Helvetica, sans-serif;
+    filter: drop-shadow(0px 0px 7px black);
+}
+.lorm{
+    height: 80px;
+    width: 500px;
+    color: black;
+    position: relative;
+    left: 430px;
+    top: 90px;
+    filter: drop-shadow(0px 0px 3px rgb(92, 92, 92));
+}
+.btn{
+    position: relative;
+    left: 430px;
+    top: 80px;
+}
+button{
+    width: 150px;
+    padding: 11px;
+    border-radius: 20px;
+    border: none;
+    margin-left: 20px;
+    border: 1px solid black;
+    background: transparent;
+    cursor: pointer;
+}
+.btn1{
+    background-color: rgb(255, 153, 0) ;
+    border: none;
+}
+button:hover{
+    box-shadow: 0px 0px 10px rgb(82, 82, 82);
+}
+button:active{
+    transform: scale(1.1);
+}

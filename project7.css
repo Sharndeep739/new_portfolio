@@ -1,0 +1,91 @@
+*{
+    margin: 0;
+    padding: 0;
+    border: border-box;
+    color: white;
+}
+body{
+    height: 100vh;
+    width: 100%;
+    background-image: url("pexels-mali-142497.jpg");
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+header h1{
+    font-size: 50px;
+    text-align: center;
+    color: white;
+    position: absolute;
+    top: 30px;
+    left: 627px;
+}
+.btn button{
+    color: black;
+}
+.login{
+    height: 400px;
+    width: 350px;
+    border: 1px solid white;
+    backdrop-filter: blur(5px);
+    border-radius: 30px;
+}
+.name{
+    text-align: center;
+    margin: 10px 0px 10px;
+}
+.input{
+    height: 60px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 25px 0;
+}
+.input input{
+ width: 100%;
+ height: 100%;
+ background: transparent;
+ border: 1px solid white;
+ border-radius: 30px;
+ color: black;
+ font-size: 15px;
+ padding-left: 15px;
+
+}
+.input input::placeholder{
+    color: white;
+    padding-left: 15px;
+    font-size: 15px;
+}
+.btn button{
+    width: 150px;
+    padding: 17px 0;
+    background: transparent;
+    border: 2px solid white;
+    color: white;
+    border-radius: 25px;
+    position: relative;
+    left: 100px;
+    margin-top: 30px;
+    overflow: hidden;
+    font-size: 15px;
+}
+span{
+    height: 100%;
+    width: 0%;
+    background-color: green;
+    position: absolute;
+    top: 0;
+    left: 0;
+    border-radius: 25px;
+    transition: all 0.5s;
+    cursor: pointer;
+    z-index: -1;
+}
+button:hover span{
+    width: 100%;
+}
+button:hover{
+    border: none;
+}
